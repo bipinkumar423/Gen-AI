@@ -1,0 +1,46 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# API Keys and Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# VS Code
+.vscode/
+
+# AI Models
+*.h5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.gguf
+
+# Large Data and Vector Databases
+datasets/
+models/
+chroma_db/
+
+# Temporary Files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Node.js
+node_modules/
