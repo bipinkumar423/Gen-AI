@@ -1,4 +1,4 @@
 Hi, This the Gen Ai course.
 I am Bipin Kumar and 
 trying to lear Python as Prerequisite Gen AI.
-It will take around 90 days to fully Complete.
+It will take around 90 days to fully Complete.m
